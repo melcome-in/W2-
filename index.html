@@ -112,7 +112,7 @@
     .head .disp{margin-top:22px}
     .head .meta,.rsvp .meta{justify-content:center}
     .center{text-align:center}
-    .inv{position:relative;margin-top:6px;touch-action:pan-x}
+    .inv{position:relative;margin-top:6px;touch-action:auto}
     .card{position:relative;padding:54px 30px 46px;background:var(--paper);color:#0d2a1e;text-align:center}
     .card::after{content:"";position:absolute;inset:10px;border:1px solid rgba(13,42,30,.18);pointer-events:none}
     .card .micro{color:#2f7d5c}
@@ -320,7 +320,6 @@
         <button class="link" id="scrOpen" type="button">Or tap to reveal</button>
         <div class="after" id="after">
           <p class="txt" style="margin-top:30px">Nikah between 11 am and 12 noon, Raiban Auditorium, Vellakkinar.</p>
-          <button class="btn" id="calAdd" type="button">Add to my calendar</button>
         </div>
         <p class="micro" id="cdL" style="margin-top:36px">Counting down</p>
         <div class="cd stg" id="cd" aria-live="off" style="margin-top:14px">
@@ -595,8 +594,7 @@
       function N(){D.dataset.on||(D.dataset.on=1,D.src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s"+O+"!6i15")}
       D.addEventListener("load",function(){D.src.indexOf("google")>-1&&D.classList.add("is-ready")}),
       c?new IntersectionObserver(function(e,t){e[0].isIntersecting&&(N(),t.disconnect())},{rootMargin:"1500px 0px"}).observe(D):N(),
-      document.getElementById("route").href="https://www.google.com/maps/dir/?api=1&destination="+O,
-      document.getElementById("calAdd").addEventListener("click",function(){window.open(i,"_blank","noopener")});
+      document.getElementById("route").href="https://www.google.com/maps/dir/?api=1&destination="+O;
 
       var Y=document.getElementById("plan"),K=Y.querySelector(".plan__rail"),W=[].slice.call(Y.querySelectorAll(".pi")),U=0,j=0,z=0;
       function G(){
